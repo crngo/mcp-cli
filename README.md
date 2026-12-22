@@ -62,3 +62,4 @@ Adopt one habit: keep every server entry in a versioned config file and edit it 
 Mcp Cli is an independent command line client, not affiliated with or endorsed by any vendor behind the Model Context Protocol. Server behavior depends on the implementation you connect to. Review the project license before redistributing binaries.
 
 <!-- m:c5653fcf37 -->
+
